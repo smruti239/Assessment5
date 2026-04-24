@@ -1,0 +1,24 @@
+.card {
+  background: #eee;
+  padding: 20px;
+  width: 250px;
+  margin: auto;
+  border-radius: 10px;
+  text-align: left;
+}
+
+.card img {
+  display: block;
+  margin: 0 auto 15px;
+  border-radius: 50%;
+}
+
+.card p {
+  margin: 6px 0;
+  font-size: 14px;
+}
+
+.gallery {
+  justify-content: center;
+}
+
